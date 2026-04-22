@@ -1,2 +1,2 @@
-main.o: ../main.cpp ../src/Application.h
-../src/Application.h:
+main.o: ../main.cpp ../core/Application.h
+../core/Application.h:

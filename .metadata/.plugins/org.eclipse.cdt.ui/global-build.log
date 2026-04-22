@@ -1,15 +1,20 @@
-16:46:23 **** Incremental Build of configuration Debug for project Light_Years_Eng ****
+18:58:14 **** Build of configuration Debug for project Light_Years_Eng ****
 make all 
-Building file: ../src/Application.cpp
+Building file: ../core/Application.cpp
 Invoking: GCC C++ Compiler
-g++ -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"src/Application.d" -MT"src/Application.o" -o "src/Application.o" "../src/Application.cpp"
-Finished building: ../src/Application.cpp
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"core/Application.d" -MT"core/Application.o" -o "core/Application.o" "../core/Application.cpp"
+Finished building: ../core/Application.cpp
+ 
+Building file: ../main.cpp
+Invoking: GCC C++ Compiler
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"main.d" -MT"main.o" -o "main.o" "../main.cpp"
+Finished building: ../main.cpp
  
 Building target: Light_Years_Eng
 Invoking: GCC C++ Linker
-g++  -o "Light_Years_Eng" ./src/Application.o  ./main.o    -lsfml-graphics -lsfml-audio -lsfml-window -lsfml-system
+g++  -o "Light_Years_Eng" ./core/Application.o  ./main.o    -lsfml-graphics -lsfml-audio -lsfml-window -lsfml-system
 Finished building target: Light_Years_Eng
  
-16:46:28 **** Incremental Build of configuration Debug for project Light_Years_Eng ****
+18:58:20 **** Incremental Build of configuration Debug for project Light_Years_Eng ****
 make all 
 make: Nothing to be done for 'all'.

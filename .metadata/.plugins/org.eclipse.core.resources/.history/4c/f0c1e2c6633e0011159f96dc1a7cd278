@@ -1,0 +1,68 @@
+
+
+
+#include <iostream>
+
+#include "../core/Application.h"
+
+
+namespace ly {
+
+	Application::Application():
+	m_window{sf::VideoMode({1024,600}),"Light Years"},
+	m_frame_rate_target{60.f}
+	{
+
+
+	} // End Application() default constructor
+
+
+
+
+
+void Application::run(void){
+
+
+	this->m_clock.restart();
+
+	float accum_time = 0;
+
+	float target_delta_time = 1.f/this->m_frame_rate_target;
+
+    while(this->m_window.isOpen()){
+
+    	// instantiate an event
+    	sf::Event window_event;
+
+    	// we keep track window_event using polling
+    	while(this->m_window.pollEvent(window_event)){
+
+    		// if we hit x on the window
+    		if (window_event.type == sf::Event::EventType::Closed)
+    			this->m_window.close();
+
+
+    	} // End inner while() tracking window_event
+
+
+    	// computing time elapsed when the window is opened
+    	accum_time += this->m_clock.restart().asSeconds();
+
+    	if(accum_time > target_delta_time){
+
+    		// eliminate delta time
+    		accum_time -= target_delta_time;
+
+    		std::cout<<"\t -> ticking at estimated frame rate"<<
+    				1.f/accum_time<<std::endl;
+
+    	}// End if(checking time)
+
+
+    } // End outer while() window is Open
+
+} // End run()
+
+
+
+} // End namespace ly

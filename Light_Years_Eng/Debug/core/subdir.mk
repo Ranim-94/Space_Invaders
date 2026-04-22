@@ -4,17 +4,17 @@
 
 # Add inputs and outputs from these tool invocations to the build variables 
 CPP_SRCS += \
-../src/Application.cpp 
+../core/Application.cpp 
 
 CPP_DEPS += \
-./src/Application.d 
+./core/Application.d 
 
 OBJS += \
-./src/Application.o 
+./core/Application.o 
 
 
 # Each subdirectory must supply rules for building sources it contributes
-src/%.o: ../src/%.cpp src/subdir.mk
+core/%.o: ../core/%.cpp core/subdir.mk
 	@echo 'Building file: $<'
 	@echo 'Invoking: GCC C++ Compiler'
 	g++ -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" -o "$@" "$<"
@@ -22,10 +22,10 @@ src/%.o: ../src/%.cpp src/subdir.mk
 	@echo ' '
 
 
-clean: clean-src
+clean: clean-core
 
-clean-src:
-	-$(RM) ./src/Application.d ./src/Application.o
+clean-core:
+	-$(RM) ./core/Application.d ./core/Application.o
 
-.PHONY: clean-src
+.PHONY: clean-core
 
