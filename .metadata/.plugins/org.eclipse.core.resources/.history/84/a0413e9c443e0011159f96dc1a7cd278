@@ -1,0 +1,12 @@
+
+
+#include <iostream>
+
+int main(){
+
+	std::cout<<"Welcome to Space Invader Game in C++"<<std::endl<<std::endl;
+
+
+
+
+}// End main()

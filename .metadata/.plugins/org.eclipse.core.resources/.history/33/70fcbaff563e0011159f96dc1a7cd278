@@ -1,0 +1,14 @@
+
+
+
+#pragma once
+
+#include <SFML/Graphics.hpp>
+
+
+class Application {
+
+
+}; // End class Application
+
+

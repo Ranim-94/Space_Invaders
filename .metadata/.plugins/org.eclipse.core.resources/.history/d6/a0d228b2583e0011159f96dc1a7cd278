@@ -1,0 +1,18 @@
+
+
+#include <iostream>
+
+#include "src/Application.h"
+
+
+
+int main(){
+
+	std::cout<<"Welcome to Space Invader Game in C++"<<std::endl<<std::endl;
+
+
+
+
+
+
+}// End main()

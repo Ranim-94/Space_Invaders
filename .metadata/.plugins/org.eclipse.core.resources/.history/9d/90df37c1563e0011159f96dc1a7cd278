@@ -1,0 +1,14 @@
+/*
+ * Application.h
+ *
+ *  Created on: Apr 22, 2026
+ *      Author: lenovo
+ */
+
+#ifndef SRC_APPLICATION_H_
+#define SRC_APPLICATION_H_
+
+class Application {
+};
+
+#endif /* SRC_APPLICATION_H_ */

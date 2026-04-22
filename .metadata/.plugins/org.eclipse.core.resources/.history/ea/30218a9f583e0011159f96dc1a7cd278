@@ -1,0 +1,38 @@
+
+
+
+
+#include "src/Application.h"
+
+
+namespace ly {
+
+	Application::Application():
+		m_window{sf::VideoMode({1440, 1024}),"My window"}{
+
+
+    while (this->m_window.isOpen()){
+
+
+    	// instantiate an event
+    	sf::Event window_event;
+
+    	// we keep track window_event using polling
+    	while(this->m_window.pollEvent(window_event)){
+
+    		// if we hit x on the window
+    		if (window_event.type == sf::Event::EventType::Closed)
+    			this->m_window.close();
+
+
+    	} // End while() tracking window_event
+
+
+    } // End while() window is Open
+
+
+
+	} // End Application()
+
+
+} // End namespace ly

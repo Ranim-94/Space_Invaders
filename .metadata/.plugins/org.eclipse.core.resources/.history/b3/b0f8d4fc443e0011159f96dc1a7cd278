@@ -1,0 +1,20 @@
+
+
+#include <iostream>
+
+#include <SFML/Graphics.hpp>
+
+
+int main(){
+
+	std::cout<<"Welcome to Space Invader Game in C++"<<std::endl<<std::endl;
+
+    // Create the main window
+    sf::RenderWindow render_window(sf::VideoMode({800, 600}), "My window");
+
+    while render_window
+
+
+
+
+}// End main()

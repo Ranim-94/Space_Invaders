@@ -1,0 +1,38 @@
+
+
+#include <iostream>
+
+#include <SFML/Graphics.hpp>
+
+
+int main(){
+
+	std::cout<<"Welcome to Space Invader Game in C++"<<std::endl<<std::endl;
+
+    // Create the main window using sf::RenderWindow constructor
+    sf::RenderWindow render_window{sf::VideoMode({800, 600}), //  video mode
+    	"My window"}; // window title
+
+    while (render_window.isOpen()){
+
+
+    	// instantiate an event
+    	sf::Event window_event;
+
+    	// we keep track window_event using polling
+    	while(render_window.pollEvent(window_event)){
+
+    		// if we hit x on the window
+    		if (window_event.type == sf::Event::EventType::Closed)
+    			render_window.close();
+
+
+    	} // End while() tracking window_event
+
+
+    } // End while() window is Open
+
+
+
+
+}// End main()
