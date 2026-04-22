@@ -22,6 +22,14 @@ namespace ly{
 		sf::Clock m_clock;
 
 
+		// Adding some private methods as some helpers
+
+		void render_internall(void);
+
+		virtual void render(void);
+		// this one is supposed to be written by child classes
+
+
 	public:
 		Application(); // default constructor
 

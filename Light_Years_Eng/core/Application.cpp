@@ -64,6 +64,9 @@ void Application::run(void){
     		std::cout<<"\t -> Ticking at estimated frame rate "<<
     		    				1.0f/accum_time<<std::endl;
 
+    		// rendering some things
+    		this->render_internall();
+
     		// eliminate delta time
     		accum_time -= target_delta_time;
 
@@ -77,6 +80,55 @@ void Application::run(void){
     } // End outer while() window is Open
 
 } // End run()
+
+
+void Application::render_internall(){
+
+	/*
+	 * this is a template function , not a from a feature point of view
+	 * but a programming pattern
+	 *
+	 * That is, we set up what we want to do before and after
+	 * a "step", and this "step" will be taken by our client
+	 * where the "step" is some kind of virtual function overwritten
+	 * by our client
+	 *
+	 * So the "step" we should not pay so much attention, but we should take
+	 * care about the setup done before and after the "step"
+	 *
+	 * */
+
+	// clear content previous frame before start drawing
+	this->m_window.clear();
+
+	// start drawing shapes: example a rectangle
+	this->render();
+
+
+	// display the content after finish drawing
+	this->m_window.display();
+
+
+} // End render_internall()
+
+
+void Application::render(void){
+
+
+	sf::RectangleShape rect{sf::Vector2f{100,100}};
+
+	// coloring the shape
+	rect.setFillColor(sf::Color::Green);
+
+	// set the position with respect to the window
+	rect.setPosition(this->m_window.getSize().x/2.f,
+			this->m_window.getSize().y/2.f);
+
+
+	this->m_window.draw(rect);
+
+
+} // End render()
 
 
 
