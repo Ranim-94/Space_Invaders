@@ -8,7 +8,7 @@ RM := rm -rf
 
 # All of the sources participating in the build are defined here
 -include sources.mk
--include core/subdir.mk
+-include framework/subdir.mk
 -include subdir.mk
 ifneq ($(MAKECMDGOALS),clean)
 ifneq ($(strip $(C++M_DEPS)),)
@@ -49,8 +49,8 @@ $(wildcard ../makefile.targets) \
 
 
 BUILD_ARTIFACT_NAME := Light_Years_Eng
-BUILD_ARTIFACT_EXTENSION :=
-BUILD_ARTIFACT_PREFIX :=
+BUILD_ARTIFACT_EXTENSION := a
+BUILD_ARTIFACT_PREFIX := lib
 BUILD_ARTIFACT := $(BUILD_ARTIFACT_PREFIX)$(BUILD_ARTIFACT_NAME)$(if $(BUILD_ARTIFACT_EXTENSION),.$(BUILD_ARTIFACT_EXTENSION),)
 
 # Add inputs and outputs from these tool invocations to the build variables 
@@ -59,19 +59,19 @@ BUILD_ARTIFACT := $(BUILD_ARTIFACT_PREFIX)$(BUILD_ARTIFACT_NAME)$(if $(BUILD_ART
 all: main-build
 
 # Main-build Target
-main-build: Light_Years_Eng
+main-build: libLight_Years_Eng.a
 
 # Tool invocations
-Light_Years_Eng: $(OBJS) $(USER_OBJS) makefile $(OPTIONAL_TOOL_DEPS)
+libLight_Years_Eng.a: $(OBJS) $(USER_OBJS) makefile $(OPTIONAL_TOOL_DEPS)
 	@echo 'Building target: $@'
-	@echo 'Invoking: GCC C++ Linker'
-	g++  -o "Light_Years_Eng" $(OBJS) $(USER_OBJS) $(LIBS) -lsfml-graphics -lsfml-audio -lsfml-window -lsfml-system
+	@echo 'Invoking: GCC Archiver'
+	ar -r -P  "libLight_Years_Eng.a" $(OBJS) $(USER_OBJS) $(LIBS)
 	@echo 'Finished building target: $@'
 	@echo ' '
 
 # Other Targets
 clean:
-	-$(RM) Light_Years_Eng
+	-$(RM) libLight_Years_Eng.a
 	-@echo ' '
 
 .PHONY: all clean dependents main-build

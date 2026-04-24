@@ -161,3 +161,23 @@ java.lang.IllegalStateException: Conflicting handlers: {[ActionHandler(org.eclip
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 	at org.eclipse.equinox.launcher.Main.main(Main.java:1454)
+!SESSION 2026-04-23 18:42:28.601 -----------------------------------------------
+eclipse.buildId=4.32.0.20240606-1231
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.cpp.product /home/lenovo/Simulation_Linux/Cpp_Game_Space_Invador
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -product org.eclipse.epp.package.cpp.product /home/lenovo/Simulation_Linux/Cpp_Game_Space_Invador
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-23 19:13:11.202
+!MESSAGE Indexed 'Space_invader_game' (0 sources, 0 headers) in 0 sec: 0 declarations; 0 references; 0 unresolved inclusions; 0 syntax errors; 0 unresolved names (0%)
+!SESSION 2026-04-24 18:53:32.454 -----------------------------------------------
+eclipse.buildId=4.32.0.20240606-1231
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.cpp.product /home/lenovo/Simulation_Linux/Cpp_Game_Space_Invador
+Command-line arguments:  -os linux -ws gtk -arch x86_64 -product org.eclipse.epp.package.cpp.product /home/lenovo/Simulation_Linux/Cpp_Game_Space_Invador
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-04-24 18:53:37.770
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.

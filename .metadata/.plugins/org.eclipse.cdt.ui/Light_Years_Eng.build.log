@@ -1,6 +1,6 @@
-19:54:56 **** Incremental Build of configuration Debug for project Light_Years_Eng ****
+19:02:58 **** Incremental Build of configuration Debug for project Light_Years_Eng ****
 make all 
 make: Nothing to be done for 'all'.
 
-19:54:56 Build Finished. 0 errors, 0 warnings. (took 226ms)
+19:02:59 Build Finished. 0 errors, 0 warnings. (took 216ms)
 

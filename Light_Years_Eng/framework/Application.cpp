@@ -1,9 +1,10 @@
 
 
 
+#include "../framework/Application.h"
+
 #include <iostream>
 
-#include "../core/Application.h"
 
 
 namespace ly {
@@ -21,6 +22,14 @@ namespace ly {
 
 
 void Application::run(void){
+
+	/* Until now in run()
+	 * - we render some shapes (rectangle,circles,...)
+	 *
+	 * - the rendering is done at a specific frame rate
+	 *
+	 * */
+
 
 
 	this->m_clock.restart();
@@ -69,9 +78,6 @@ void Application::run(void){
 
     		// eliminate delta time
     		accum_time -= target_delta_time;
-
-
-
 
 
     	}// End if(checking time)

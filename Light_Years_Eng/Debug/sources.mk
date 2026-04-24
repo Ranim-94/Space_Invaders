@@ -16,6 +16,7 @@ OBJ_SRCS :=
 O_SRCS := 
 SX_SRCS := 
 S_UPPER_SRCS := 
+ARCHIVES := 
 C++M_DEPS := 
 C++_DEPS := 
 CCM_DEPS := 
@@ -25,11 +26,10 @@ CXXM_DEPS :=
 CXX_DEPS := 
 C_DEPS := 
 C_UPPER_DEPS := 
-EXECUTABLES := 
 OBJS := 
 
 # Every subdirectory with source files must be described here
 SUBDIRS := \
-core \
 . \
+framework \
 

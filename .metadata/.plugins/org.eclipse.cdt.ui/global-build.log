@@ -1,20 +1,47 @@
-19:54:50 **** Build of configuration Debug for project Light_Years_Eng ****
+19:02:50 **** Build of configuration Debug for project Light_Years_Eng ****
 make all 
-Building file: ../core/Application.cpp
+Building file: ../framework/Application.cpp
 Invoking: GCC C++ Compiler
-g++ -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"core/Application.d" -MT"core/Application.o" -o "core/Application.o" "../core/Application.cpp"
-Finished building: ../core/Application.cpp
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"framework/Application.d" -MT"framework/Application.o" -o "framework/Application.o" "../framework/Application.cpp"
+Finished building: ../framework/Application.cpp
  
-Building file: ../main.cpp
+Building file: ../Entery_Point.cpp
 Invoking: GCC C++ Compiler
-g++ -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"main.d" -MT"main.o" -o "main.o" "../main.cpp"
-Finished building: ../main.cpp
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"Entery_Point.d" -MT"Entery_Point.o" -o "Entery_Point.o" "../Entery_Point.cpp"
+../Entery_Point.cpp: In function ‘int main()’:
+../Entery_Point.cpp:13:9: warning: deleting object of polymorphic class type ‘ly::Application’ which has non-virtual destructor might cause undefined behavior [-Wdelete-non-virtual-dtor]
+   13 |         delete app;
+      |         ^~~~~~~~~~
+Finished building: ../Entery_Point.cpp
  
-Building target: Light_Years_Eng
-Invoking: GCC C++ Linker
-g++  -o "Light_Years_Eng" ./core/Application.o  ./main.o    -lsfml-graphics -lsfml-audio -lsfml-window -lsfml-system
-Finished building target: Light_Years_Eng
+Building target: libLight_Years_Eng.a
+Invoking: GCC Archiver
+ar -r -P  "libLight_Years_Eng.a" ./framework/Application.o  ./Entery_Point.o   
+ar: creating libLight_Years_Eng.a
+Finished building target: libLight_Years_Eng.a
  
-19:54:56 **** Incremental Build of configuration Debug for project Light_Years_Eng ****
+19:02:51 **** Incremental Build of configuration Debug for project Light_Years_Eng ****
 make all 
 make: Nothing to be done for 'all'.
+19:02:51 **** Build of configuration Debug for project Space_invader_game ****
+make all 
+Building file: ../Game_Application.cpp
+Invoking: GCC C++ Compiler
+g++ -I"/home/lenovo/Simulation_Linux/Cpp_Game_Space_Invador/Light_Years_Eng" -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"Game_Application.d" -MT"Game_Application.o" -o "Game_Application.o" "../Game_Application.cpp"
+Finished building: ../Game_Application.cpp
+ 
+Building target: Space_invader_game
+Invoking: GCC C++ Linker
+g++ -L"/home/lenovo/Simulation_Linux/Cpp_Game_Space_Invador/Light_Years_Eng/Debug" -o "Space_invader_game" ./Game_Application.o    -lLight_Years_Eng -lsfml-graphics -lsfml-audio -lsfml-window -lsfml-system
+Finished building target: Space_invader_game
+ 
+19:02:58 **** Incremental Build of configuration Debug for project Light_Years_Eng ****
+make all 
+make: Nothing to be done for 'all'.
+19:02:59 **** Incremental Build of configuration Debug for project Space_invader_game ****
+make all 
+Building target: Space_invader_game
+Invoking: GCC C++ Linker
+g++ -L"/home/lenovo/Simulation_Linux/Cpp_Game_Space_Invador/Light_Years_Eng/Debug" -o "Space_invader_game" ./Game_Application.o    -lLight_Years_Eng -lsfml-graphics -lsfml-audio -lsfml-window -lsfml-system
+Finished building target: Space_invader_game
+ 
